@@ -485,7 +485,10 @@ def append_to_yaml(yaml_path, new_papers):
             entry["venue"] = e["venue"]
         papers.append(entry)
     data["papers"] = papers
-    tmp_path = yaml_path.with_suffix('.tmp')
+    # Atomic write: pid-suffixed tmp + os.replace so a crash/timeout
+    # mid-write can never truncate papers.yaml (a plain open('w') once
+    # lost 14k lines in marketing-research).
+    tmp_path = str(yaml_path) + f".tmp.{os.getpid()}"
     with open(tmp_path, "w", encoding="utf-8") as f:
         yaml.dump(data, f, default_flow_style=False,
                   allow_unicode=True, sort_keys=False)
