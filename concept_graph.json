@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "term": "Surveys & Taxonomies",
+      "kind": "taxonomy",
+      "df": 2
+    },
+    {
+      "id": 1,
+      "term": "survey",
+      "kind": "curated",
+      "df": 2
+    },
+    {
+      "id": 2,
+      "term": "Methods & Architectures",
+      "kind": "taxonomy",
+      "df": 1
+    },
+    {
+      "id": 3,
+      "term": "Applications",
+      "kind": "taxonomy",
+      "df": 1
+    },
+    {
+      "id": 4,
+      "term": "Evaluation & Benchmarks",
+      "kind": "taxonomy",
+      "df": 1
+    },
+    {
+      "id": 5,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 1
+    },
+    {
+      "id": 6,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 7,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 8,
+      "term": "meta analysis",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 9,
+      "term": "case study",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 10,
+      "term": "qualitative",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 11,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 12,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 13,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 14,
+      "term": "interview",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 15,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 16,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 17,
+      "term": "research gap",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 18,
+      "term": "grounded theory",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 19,
+      "term": "triangulation",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 20,
+      "term": "framework",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 21,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 22,
+      "term": "open access",
+      "kind": "curated",
+      "df": 0
+    },
+    {
+      "id": 23,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "weight": 2
+    }
+  ],
+  "stats": {
+    "concepts": 24,
+    "edges": 1,
+    "papers": 5
+  }
+}
