@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "total_papers": 5,
+    "generated_date": "2026-03",
+    "taxonomy": {
+      "categories": 4,
+      "subcategories": 3,
+      "total_cells": 12,
+      "filled_cells": 5,
+      "saturation": 41.7,
+      "empty_cells": 7
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "application": 1,
+    "evaluation": 1,
+    "method": 1,
+    "survey": 2
+  },
+  "by_subcategory": {
+    "agentic": 1,
+    "hybrid": 2,
+    "non-agentic": 2
+  },
+  "by_year": {
+    "2025": 3,
+    "2026": 2
+  },
+  "by_cell": {
+    "survey/hybrid": 1,
+    "method/agentic": 1,
+    "application/non-agentic": 1,
+    "evaluation/hybrid": 1,
+    "survey/non-agentic": 1
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "method",
+      "papers": 1
+    },
+    {
+      "keyword": "survey",
+      "papers": 1
+    },
+    {
+      "keyword": "analysis",
+      "papers": 1
+    }
+  ],
+  "momentum": [
+    {
+      "id": "method",
+      "name": "Method",
+      "total": 1,
+      "recent": 1,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.1,
+      "score": 100.0
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 2,
+      "recent": 1,
+      "prior": 1,
+      "growth_pct": 0.0,
+      "recent_share": 0.5,
+      "papers_per_month": 0.1,
+      "score": 50.0
+    },
+    {
+      "id": "application",
+      "name": "Application",
+      "total": 1,
+      "recent": 0,
+      "prior": 1,
+      "growth_pct": -100.0,
+      "recent_share": 0.0,
+      "papers_per_month": 0.0,
+      "score": -100.0
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "total": 1,
+      "recent": 0,
+      "prior": 1,
+      "growth_pct": -100.0,
+      "recent_share": 0.0,
+      "papers_per_month": 0.0,
+      "score": -100.0
+    }
+  ],
+  "category_trajectory": {
+    "application": {
+      "2025": 1
+    },
+    "evaluation": {
+      "2025": 1
+    },
+    "method": {
+      "2026": 1
+    },
+    "survey": {
+      "2025": 1,
+      "2026": 1
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "method",
+      "recent": 1,
+      "total": 1,
+      "burst_score": 2.5,
+      "recent_share": 0.5
+    },
+    {
+      "keyword": "survey",
+      "recent": 1,
+      "total": 2,
+      "burst_score": 1.25,
+      "recent_share": 0.5
+    },
+    {
+      "keyword": "analysis",
+      "recent": 1,
+      "total": 2,
+      "burst_score": 1.25,
+      "recent_share": 0.5
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 5,
+    "doi": 0,
+    "other": 0
+  },
+  "venues": [],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "survey/hybrid",
+        "papers": 1
+      },
+      {
+        "cell": "method/agentic",
+        "papers": 1
+      },
+      {
+        "cell": "application/non-agentic",
+        "papers": 1
+      },
+      {
+        "cell": "evaluation/hybrid",
+        "papers": 1
+      },
+      {
+        "cell": "survey/non-agentic",
+        "papers": 1
+      }
+    ],
+    "white_space": []
+  },
+  "top_authors": [
+    {
+      "name": "Example Author A",
+      "papers": 1
+    },
+    {
+      "name": "Example Author B",
+      "papers": 1
+    },
+    {
+      "name": "Example Author C",
+      "papers": 1
+    },
+    {
+      "name": "Example Author D",
+      "papers": 1
+    },
+    {
+      "name": "Example Author E",
+      "papers": 1
+    },
+    {
+      "name": "Example Author F",
+      "papers": 1
+    },
+    {
+      "name": "Example Author G",
+      "papers": 1
+    },
+    {
+      "name": "Example Author H",
+      "papers": 1
+    }
+  ]
+}
