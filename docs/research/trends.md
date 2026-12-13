@@ -1,16 +1,15 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-11-08  
-**Window:** since 2025-11 — 3 of 5 papers
+**Generated:** 2026-12-13  
+**Window:** since 2025-12 — 2 of 5 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| method | 1 | 1 | 1.7× |
-| application | 1 | 1 | 1.7× |
-| survey | 1 | 2 | 0.8× |
-| analysis | 1 | 2 | 0.8× |
+| method | 1 | 1 | 2.5× |
+| survey | 1 | 2 | 1.2× |
+| analysis | 1 | 2 | 1.2× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -18,6 +17,5 @@
 |------|--------|-------|--------------|
 | `survey/hybrid` | 1 | 1 | 100% |
 | `method/agentic` | 1 | 1 | 100% |
-| `application/non-agentic` | 1 | 1 | 100% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

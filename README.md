@@ -205,7 +205,7 @@ Sources: **arXiv** 5 (100%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | survey | **2** | 1 | ████████████ |
-| application | **1** | 1 | ██████░░░░░░ |
+| application | **1** | 0 | ██████░░░░░░ |
 | evaluation | **1** | 0 | ██████░░░░░░ |
 | method | **1** | 1 | ██████░░░░░░ |
 
@@ -220,19 +220,18 @@ Sources: **arXiv** 5 (100%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Application | 1 | 0.1/mo | 100% | 100 |
 | Method | 1 | 0.1/mo | 100% | 100 |
 | Survey | 2 | 0.1/mo | 50% | 50 |
+| Application | 1 | 0.0/mo | 0% | -100 |
 | Evaluation | 1 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| method | 1 | 1.67 |
-| application | 1 | 1.67 |
-| survey | 1 | 0.83 |
-| analysis | 1 | 0.83 |
+| method | 1 | 2.5 |
+| survey | 1 | 1.25 |
+| analysis | 1 | 1.25 |
 
 ### Research gaps (thinnest cells)
 
@@ -244,7 +243,7 @@ Sources: **arXiv** 5 (100%).
 | `evaluation/hybrid` | 1 |
 | `survey/non-agentic` | 1 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
