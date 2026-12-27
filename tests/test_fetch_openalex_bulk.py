@@ -389,3 +389,46 @@ def test_rate_exhausted_not_429():
         resp = Mock()
         resp.status_code = code
         assert ob._budget_exhausted(resp) is False
+
+
+def test_persistent_rate_limit_aborts(monkeypatch):
+    """A 429 that survives retries raises RateLimitExhausted instead of looping categories."""
+    import requests
+
+    class FakeResp:
+        status_code = 429
+        headers = {"x-ratelimit-remaining": "50", "retry-after": "5"}
+
+    class FakeSession:
+        def __init__(self):
+            self.headers = {}
+
+        def get(self, *a, **kw):
+            return FakeResp()
+
+    monkeypatch.setattr(requests, "Session", FakeSession)
+    monkeypatch.setattr(ob, "get_cached", lambda *a, **k: None)
+    monkeypatch.setattr(ob.time, "sleep", lambda s: None)
+    with pytest.raises(ob.RateLimitExhausted):
+        ob.fetch_category("x", 12, 10, 0)
+
+
+def test_exhausted_budget_propagates(monkeypatch):
+    """Budget exhaustion (remaining 0) from fetch_category is not swallowed by the retry loop."""
+    import requests
+
+    class FakeResp:
+        status_code = 429
+        headers = {"x-ratelimit-remaining": "0", "retry-after": "7200"}
+
+    class FakeSession:
+        def __init__(self):
+            self.headers = {}
+
+        def get(self, *a, **kw):
+            return FakeResp()
+
+    monkeypatch.setattr(requests, "Session", FakeSession)
+    monkeypatch.setattr(ob, "get_cached", lambda *a, **k: None)
+    with pytest.raises(ob.RateLimitExhausted):
+        ob.fetch_category("x", 12, 10, 0)
